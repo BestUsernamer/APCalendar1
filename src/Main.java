@@ -2,8 +2,10 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        APCalendar calendar = new APCalendar();
-        System.out.println(APCalendar.isLeapYear(1600));
+
+        System.out.println(APCalendar.numberOfLeapYears(2000,2025));
+        System.out.println(APCalendar.dayOfWeek(1, 5, 2019));
+        System.out.println(APCalendar.dayOfWeek(1, 10, 2019));
     }
 
     }
